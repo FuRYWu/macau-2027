@@ -1235,7 +1235,6 @@ button:active { transform:scale(.96) }
   function switchTheme(){
     current=(current+1)%themes.length;
     applyTheme();
-    toast(theme.name);
     fireworks.clear();send(.16,.24,.17,theme.colors[0],-.31);send(.87,.26,.14,theme.colors[0]);
   }
   el('start').onclick=countdown;
